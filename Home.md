@@ -10,6 +10,8 @@ Current supported functionalities:
  - AutoAcceptResurrectRequests: specifies if the bot should always accept resurrect request from any player.
  - AutoResurrect: specifies if the bot should release the spirit, walk to the corpse and resurrect on its own.
  - Begger: specifies if the bot should follow players around, begging for gold till the target player gives them some money.
+- Bots /yawn every few minutes to avoid getting kicked for being afk.
+- Bots can be summoned by GMs around the world
 
 Developer reference:
 - Scheduled Actions
