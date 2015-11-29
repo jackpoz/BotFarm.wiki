@@ -16,6 +16,6 @@ Current supported functionalities:
 
 Developer reference:
 - Scheduled Actions
- - Documentation currently missing
+ - Scheduled Actions are the current supported way to schedule code to be executed after the specified time and with the specified interval. Scheduled Actions with ActionFlag set can be cancelled specifying the same flag. For examples refer to BotGame.Start() https://github.com/jackpoz/BotFarm/blob/master/BotFarm/BotGame.cs#L134
 - Triggers
  - Documentation currently missing
